@@ -299,6 +299,62 @@
             "nodeKind": "file"
           }
         ]
+      },
+      "red": {
+        "fromGreen": {
+          "overrides": [
+            {
+              "kind": "directory",
+              "path": ".",
+              "result": "present",
+              "sha256": "bc430d979321e0f545094eb469a1517c1ed44b9cc27fc7d09a54015fbde4e70f"
+            },
+            {
+              "kind": "structure",
+              "path": ".",
+              "result": "present",
+              "sha256": "5826e71bef7540192f9cd0b28a6a25d32e9d5149ec7c34f1f8e702bb1d590fcb"
+            },
+            {
+              "kind": "probe",
+              "path": "\u003cunknown\u003e",
+              "result": "missing"
+            },
+            {
+              "kind": "directory",
+              "path": "tests",
+              "result": "present",
+              "sha256": "db4ae170b10e8d8dd25510a516e8a624239b479250656c98df0807c282add836"
+            },
+            {
+              "kind": "probe",
+              "path": "tests/progressive-workloads.yaml",
+              "result": "present",
+              "sha256": "19b8deb7efe652e1ce17e58278a533aec139942aa9242338ed1390bf6781bf7e"
+            },
+            {
+              "kind": "read",
+              "path": "tests/progressive-workloads.yaml",
+              "result": "present",
+              "sha256": "34933d5ac04c928fa43200d4b4c51479f8c6e2baee419e0b83c7343f9c9aa1ec"
+            },
+            {
+              "kind": "probe",
+              "path": "tests/test_progressive_delivery.py",
+              "result": "present",
+              "sha256": "528dc46030fe25e1a75ea9d23e8c07ee8c5e96e2c4c49d8ff6807ae4a63b2871"
+            },
+            {
+              "kind": "read",
+              "path": "tests/test_progressive_delivery.py",
+              "result": "present",
+              "sha256": "a8c8c556b7fc2638a68f428048403cefe03aefc48ca475a664fe40848ecd21bc"
+            }
+          ]
+        },
+        "execution": {
+          "kind": "full"
+        }
       }
     },
     {
