@@ -1,6 +1,6 @@
 {{- range $resource := .Values.resources -}}
 {{- $object := deepCopy $resource -}}
-{{- if has $object.kind (list "ConfigMap" "Secret" "Service" "PersistentVolumeClaim" "NetworkPolicy") -}}
+{{- if has $object.kind (list "ConfigMap" "Secret" "Service" "PersistentVolumeClaim" "NetworkPolicy" "Gateway" "HTTPRoute") -}}
 {{- if not (hasKey $object.metadata "namespace") -}}{{- $_ := set $object.metadata "namespace" $.Release.Namespace -}}{{- end -}}
 {{- end -}}
 ---
