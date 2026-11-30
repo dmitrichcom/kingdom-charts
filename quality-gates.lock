@@ -166,14 +166,14 @@
             "kind": "probe",
             "path": "charts/kingdom-workload/templates/resources.yaml",
             "result": "present",
-            "sha256": "7a55864d14962e2bc621bda87bd2456c04f1fdd8569ae3a16bcda56d7f7c172b",
+            "sha256": "fe0ab0c6ce9b6a20a41b75eb723f42486b9a5e76abea7db08abe235849a6d3a2",
             "nodeKind": "file"
           },
           {
             "kind": "read",
             "path": "charts/kingdom-workload/templates/resources.yaml",
             "result": "present",
-            "sha256": "456f1d70f099822774beb1018718016520bd42953a723ce89abd12b27f725f19",
+            "sha256": "adab41d8fd3607cc415b3c19668bd8f3d886eadae1665dde5e2da876a46dd9c3",
             "nodeKind": "file"
           },
           {
@@ -250,11 +250,19 @@
             "kind": "directory",
             "path": "tests",
             "result": "present",
-            "sha256": "affb5162bed843c1083a6a75b710ec6aa9f4e87d2ab67b176f72f6b014dde800",
+            "sha256": "db4ae170b10e8d8dd25510a516e8a624239b479250656c98df0807c282add836",
             "nodeKind": "directory",
             "entries": [
               {
+                "path": "progressive-workloads.yaml",
+                "kind": "file"
+              },
+              {
                 "path": "test_chart.py",
+                "kind": "file"
+              },
+              {
+                "path": "test_progressive_delivery.py",
                 "kind": "file"
               },
               {
@@ -272,6 +280,20 @@
           },
           {
             "kind": "probe",
+            "path": "tests/progressive-workloads.yaml",
+            "result": "present",
+            "sha256": "19b8deb7efe652e1ce17e58278a533aec139942aa9242338ed1390bf6781bf7e",
+            "nodeKind": "file"
+          },
+          {
+            "kind": "read",
+            "path": "tests/progressive-workloads.yaml",
+            "result": "present",
+            "sha256": "34933d5ac04c928fa43200d4b4c51479f8c6e2baee419e0b83c7343f9c9aa1ec",
+            "nodeKind": "file"
+          },
+          {
+            "kind": "probe",
             "path": "tests/test_chart.py",
             "result": "present",
             "sha256": "acb0bafd8e26666b3628820d6e286dc3b09b298c3355c778f03207c331287c91",
@@ -282,6 +304,20 @@
             "path": "tests/test_chart.py",
             "result": "present",
             "sha256": "75193b6c3a6d497201e4adeb2ae1bebd578f06949a0c8cf46a5a9dceb79fb94c",
+            "nodeKind": "file"
+          },
+          {
+            "kind": "probe",
+            "path": "tests/test_progressive_delivery.py",
+            "result": "present",
+            "sha256": "528dc46030fe25e1a75ea9d23e8c07ee8c5e96e2c4c49d8ff6807ae4a63b2871",
+            "nodeKind": "file"
+          },
+          {
+            "kind": "read",
+            "path": "tests/test_progressive_delivery.py",
+            "result": "present",
+            "sha256": "a8c8c556b7fc2638a68f428048403cefe03aefc48ca475a664fe40848ecd21bc",
             "nodeKind": "file"
           },
           {
@@ -519,7 +555,7 @@
     {
       "gate": "helm-template",
       "definitionSha256": "596dbf06e39a7a3314587852c2386eb9354f41576e0a5add79f6fadee15281b5",
-      "durationNanos": 1095068583
+      "durationNanos": 19131232725
     },
     {
       "gate": "kubernetes-compiler",
