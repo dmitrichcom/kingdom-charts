@@ -4,8 +4,9 @@ This repository owns reusable Helm templates, defaults, schemas and chart tests.
 It contains no image resolver, Compose compiler, OCI publisher or deployment
 executor. Those CD mechanisms live in
 [`dmitrichcom/deployments`](https://github.com/dmitrichcom/deployments).
-Product values, runtime-input declarations, generated `rendered` history and the
-workflow dispatch entry point belong to each `<product>-deployment` repository.
+Product values, runtime-input declarations, release bindings and generated
+artifacts belong to each `<product>-deployment` repository. Runtime delivery
+uses Deployment creation under the [central CD contract](https://github.com/dmitrichcom/deployments/blob/HEAD/docs/cd-contract.md).
 
 ## `kingdom-workload` 0.3
 
