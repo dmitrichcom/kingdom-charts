@@ -14,13 +14,9 @@
             "kind": "directory",
             "path": ".",
             "result": "present",
-            "sha256": "bc430d979321e0f545094eb469a1517c1ed44b9cc27fc7d09a54015fbde4e70f",
+            "sha256": "b08728e169a1a9d74fff1f96bcc0388bc12e496ebb5e2866a969aa603d57b512",
             "nodeKind": "directory",
             "entries": [
-              {
-                "path": ".git",
-                "kind": "directory"
-              },
               {
                 "path": ".github",
                 "kind": "directory"
@@ -559,7 +555,7 @@
     {
       "gate": "helm-template",
       "definitionSha256": "596dbf06e39a7a3314587852c2386eb9354f41576e0a5add79f6fadee15281b5",
-      "durationNanos": 11290861418
+      "durationNanos": 19131232725
     },
     {
       "gate": "kubernetes-compiler",
